@@ -15,12 +15,13 @@ import java.util.List;
 @RestController
 @RequestMapping("/admin")
 public class AdminController {
-    private AdminService adminService;
+    private  AdminService adminService;
 
-@Autowired
-public AdminController(AdminService adminService) {
-    this.adminService = adminService;
-}
+    @Autowired
+    AdminController(AdminService adminService){
+        this.adminService = adminService;
+    }
+
 
 @PostMapping("/register")
 public RegisterAdminResponse register(@RequestBody RegisterAdminRequest request) {
